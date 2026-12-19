@@ -13,7 +13,6 @@ family.entries.forEach((e, i) => {
   if (f.email) f.email = 'maria@example.com';
   if (f.address) f.address = '12 Oak Lane, Sample City';
   if (e.type === 'box') f.bank = 'Chase, Oak Lane branch';
-  if (f.company === 'Ventura County') f.company = 'Sample County';
   if (e.type === 'medicine') {
     f.name = 'Sample medicine ' + (++medicines);
     f.dose = 'See the sample prescription.';
